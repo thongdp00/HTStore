@@ -1,0 +1,6 @@
+{
+  "name": "HT Store",
+  "description": "Kho ứng dụng Android TV & Android Box hỗ trợ tải và cập nhật file APK trực tiếp từ máy tính.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
